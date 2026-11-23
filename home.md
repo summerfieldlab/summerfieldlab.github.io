@@ -14,7 +14,7 @@ Lab retreat in the Cotswolds, autumn 2025
 
 Please also follow us on [Twitter](https://twitter.com/summerfieldlab?lang=en) or [BlueSky](https://bsky.app/profile/summerfieldlab.bsky.social)
 
-** We have funding from the Wellcome Trust, European Commission, [checks-and-balances.ai]((https://checks-and-balances.ai), and the Cooperative AI Foundation. We are always interested in hearing from prospective postdocs. Please get in touch if you are interested: christopher.summerfield@psy.ox.ac.uk **
+** We have funding from the Wellcome Trust, European Commission, [checks-and-balances.ai](https://checks-and-balances.ai), and the Cooperative AI Foundation. We are always interested in hearing from prospective postdocs. Please get in touch if you are interested: christopher.summerfield@psy.ox.ac.uk **
 
 If you would like to apply to the lab as a prospective graduate student (2028 entry - **2027 process is full**), please can you complete this [form](https://docs.google.com/forms/d/e/1FAIpQLScxRnZr2NtpwPiW5Ge0bYdK2JeVewAaOziJY-HdNOFtv7wICw/viewform) before October 1st, 2027. More details [here](https://https://humaninformationprocessing.com/practical/).
 
