@@ -39,10 +39,6 @@ PhD Students and Research Assistants:
     bio: "Jirko is funded by the ESRC and co-supervised by [Andrew Saxe](https://www.saxelab.org/)."
     img: /assets/images/people/screenshot-2021-09-28-at-20.09.52-1.png
 
-  - name: Kai Sandbrink
-    bio: "Kai now works at [prefrontal.ai](https://prefrontal.ai/)"
-    img: /assets/images/people/screenshot-2022-02-10-at-11.02.25.png
-
   - name: Mia Whitefield
     bio: "Mia is on the 4-year Biosciences DTP and is co-supervised by [Helen Barron](https://www.merton.ox.ac.uk/people/dr-helen-barron)."
     img: /assets/images/people/screenshot-2023-10-25-at-14.18.29.png
@@ -132,6 +128,10 @@ Alumni (PhD Students / RAs):
   - name: Brian Christian
     bio: "[Brian](https://brianchristian.org) was co-supervised by [Jakob Foerster](https://eng.ox.ac.uk/people/jakob-foerster/) and [Mira Dumbalska](https://www.psy.ox.ac.uk/people/tsvetomira-dumbalska). He is now a postdoc with [Stuart Russell](https://people.eecs.berkeley.edu/~russell/) at [CHAI](https://humancompatible.ai), UC Berkeley."
     img: /assets/images/people/screenshot-2023-10-25-at-14.18.35.png
+
+  - name: Kai Sandbrink
+    bio: "Kai now works at [prefrontal.ai](https://prefrontal.ai/)"
+    img: /assets/images/people/screenshot-2022-02-10-at-11.02.25.png
 
 
 Alumni (Postdocs):
