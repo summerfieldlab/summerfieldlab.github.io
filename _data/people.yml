@@ -8,10 +8,6 @@ Postdocs and Fellows:
   - name: Mira Dumbalska
     bio: "Mira completed her PhD in Oxford and is now a postdoc funded by [Schmidt Futures](https://www.schmidtfutures.com/)."
     img: /assets/images/people/screenshot-2020-12-31-at-09.01.52.png
-  
-  - name: Jessica Thompson
-    bio: "[Jess](https://thompsonj.github.io/) completed her PhD with Marc Schonwiesner at [BRAMS](https://brams.org/) and Yoshua Bengio at [MILA](https://mila.quebec/en/). She is now funded by [NSERC](https://www.nserc-crsng.gc.ca/index_eng.asp)."
-    img: /assets/images/people/screenshot-2021-05-20-at-16.16.42.png
 
   - name: Qingtian Mi
     bio: "[Qingtian](https://www.researchgate.net/profile/Qingtian-Mi) completed his PhD with Lusha Zhu, and is now a Peking University Postdoctoral Exchange Fellow."
@@ -215,10 +211,6 @@ Alumni (Postdocs):
     bio: "Jacques is now a tenured INSERM researcher at the [ILCB](https://www.ilcb.fr/jacques-pesnot-lerousseau/) in Marseille "
     img: /assets/images/people/screenshot-2022-02-09-at-21.45.22.png
 
-  - name: Alex Grogan
-    bio: "Alex was a software engineer in the lab"
-    img: /assets/images/people/image.png
-
   - name: Ellie Holton
     bio: "Ellie is now an Assistant Professor at [Columbia University](https://psychology.columbia.edu/)"
     img: /assets/images/people/screenshot-2022-02-10-at-11.02.20.png
@@ -230,3 +222,7 @@ Alumni (Postdocs):
   - name: Csaba Botos
     bio: "[Csabi](https://botcs.github.io/academic/) is now a Research Scientist at DeepMind "
     img: /assets/images/people/screenshot-2026-01-27-at-09.29.38.png
+
+  - name: Jessica Thompson
+    bio: "[Jess](https://thompsonj.github.io/) is now an Assistant Professor at the [University of Glasgow](https://www.gla.ac.uk/schools/psychologyneuroscience/)."
+    img: /assets/images/people/screenshot-2021-05-20-at-16.16.42.png
